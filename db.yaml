@@ -30,6 +30,8 @@ metadata:
                   fieldPath: metadata.name
                   fieldPath: spec.nodeName
                   fieldPath: metadata.spacespace
+
+    Volume: 
 ---
 apiVersion: v1
 kind: Service
