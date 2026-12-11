@@ -19,6 +19,6 @@ name:
         pathType: 
         backend:
           service:
-            name: relais-web
+            name: web
             port:
               number: 80
