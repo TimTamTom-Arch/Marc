@@ -22,4 +22,5 @@ metadata:
   spec: 
     selector:
       app: relais-web
+      Ingress: https://marc.andromed.cloud
 
