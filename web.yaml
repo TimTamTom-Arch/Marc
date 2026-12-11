@@ -13,6 +13,12 @@ metadata:
     app: relais-web
       image: ghcr.io/jsurquin/relais-web:latest
             ContainerPort: 8080
+            env:
+            valueFrom:
+              configMapKeyRef:
+              name: relais
+              key: API_UPSTREAM
+            
 ---
 
 apiVersion: v1
