@@ -13,6 +13,13 @@ metadata:
     app: relais-db
       image: ghcr.io/jsurquin/relais-db:latest
       ContainerPort: 5432
+                  env:
+            valueFrom:
+              configMapKeyRef:
+              name: relais
+              key: POSTGRES_USER
+              key: POSTGRES_DB
+
 
                     valueFrom:
                 fieldRef:
