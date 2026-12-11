@@ -13,8 +13,13 @@ metadata:
     app: relais-db
       image: ghcr.io/jsurquin/relais-db:latest
       ContainerPort: 5432
----
 
+                    valueFrom:
+                fieldRef:
+                  fieldPath: metadata.name
+                  fieldPath: spec.nodeName
+                  fieldPath: metadata.spacespace
+---
 apiVersion: v1
 kind: Service
 metadata:
