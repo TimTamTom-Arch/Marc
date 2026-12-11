@@ -1,1 +1,23 @@
+apiVersion: v1
+kind: Deployment
+metadata:
+  name: relais-db
+spec:  
+  replicas: 2
+selector:
+  matchLabels:
+    app: relais-db
+template:
+metadata:
+  labels:
+    app: relais-db
+      image: ghcr.io/jsurquin/relais-db:latest
+---
 
+apiVersion: v1
+kind: Service
+metadata:
+  name: relais-db
+  spec: 
+    selector:
+      app: relais-db
