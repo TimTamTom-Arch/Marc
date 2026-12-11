@@ -1,24 +1,24 @@
 apiVersion: v1
 kind: Deployment
 metadata:
-  name: relais-web
+  name: relais-api
 spec:  
   replicas: 2
 selector:
   matchLabels:
-    app: relais-web
+    app: relais-api
 template:
 metadata:
   labels:
-    app: relais-web
-      image: ghcr.io/jsurquin/relais-web:latest
+    app: relais-api
+      image: ghcr.io/jsurquin/relais-api:latest
             ContainerPort: 3000
 ---
 
 apiVersion: v1
 kind: Service
 metadata:
-  name: relais-web
+  name: api
   spec: 
     selector:
-      app: relais-web
+      app: relais-api
