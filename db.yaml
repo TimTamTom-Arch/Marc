@@ -12,6 +12,7 @@ metadata:
   labels:
     app: relais-db
       image: ghcr.io/jsurquin/relais-db:latest
+      ContainerPort: 5432
 ---
 
 apiVersion: v1
