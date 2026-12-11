@@ -21,7 +21,8 @@ metadata:
             valueFrom:
               configMapKeyRef:
               name: relais
-              key: API_UPSTREAM
+              key: PORT
+              key: SEED
 
               valueFrom:
                 fieldRef:
@@ -37,3 +38,7 @@ metadata:
   spec: 
     selector:
       app: relais-api
+   Ports:
+   - port: 3000
+   targetPort: 3000
+   type: ClusterIP
