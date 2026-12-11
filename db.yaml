@@ -18,7 +18,7 @@ metadata:
 apiVersion: v1
 kind: Service
 metadata:
-  name: relais-db
+  name: db
   spec: 
     selector:
       app: relais-db
