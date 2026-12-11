@@ -1,1 +1,24 @@
+apiversion: v1
+kind: ingress
+ingressClassName: traefik
 
+annotations:
+cert-manager.io/cluster-issuer: letsencrypt
+
+metadata:
+name: 
+  tls: 
+  - hosts: 
+    - marc.andromed.cloud
+  secretName: relais-tls
+  rules:
+  - host: marc.andromed.cloud
+    http:
+      paths:
+      - path: /
+        pathType: 
+        backend:
+          service:
+            name: relais-web
+            port:
+              number: 80
