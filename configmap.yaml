@@ -1,1 +1,14 @@
-
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: relais
+data: 
+  valueFrom:
+configMapKeyRef:
+name: relais
+key: API_UPSTREAM
+value: http://api
+PORT: 3000
+SEED: true
+POSTGRES_USER: relais
+POSTGRES_DB: relais
