@@ -31,7 +31,9 @@ metadata:
                   fieldPath: spec.nodeName
                   fieldPath: metadata.spacespace
 
-    Volume: 
+    VolumeClaimTemplate:
+      metadata: 
+       name: VolumeData
 ---
 apiVersion: v1
 kind: Service
