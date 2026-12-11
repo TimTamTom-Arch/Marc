@@ -12,6 +12,7 @@ metadata:
   labels:
     app: relais-web
       image: ghcr.io/jsurquin/relais-web:latest
+            ContainerPort: 8080
 ---
 
 apiVersion: v1
