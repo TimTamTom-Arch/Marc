@@ -27,3 +27,7 @@ metadata:
   spec: 
     selector:
       app: relais-db
+         Ports:
+   - port: 5432
+   targetPort: 5432
+   type: ClusterIP
