@@ -17,6 +17,17 @@ metadata:
             ValueFrom: SecretKeyRef:
               name: relais-db
               key: DATABASE_URL
+            
+            valueFrom:
+              configMapKeyRef:
+              name: relais
+              key: API_UPSTREAM
+
+              valueFrom:
+                fieldRef:
+                  fieldPath: metadata.name
+                  fieldPath: spec.nodeName
+                  fieldPath: metadata.spacespace
 ---
 
 apiVersion: v1
