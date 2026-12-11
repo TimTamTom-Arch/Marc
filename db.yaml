@@ -31,7 +31,7 @@ metadata:
                   fieldPath: spec.nodeName
                   fieldPath: metadata.spacespace
 
-    VolumeClaimTemplate:
+    VolumeClaimTemplates:
       metadata: 
        name: VolumeData
 ---
