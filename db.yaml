@@ -31,14 +31,18 @@ metadata:
                   fieldPath: spec.nodeName
                   fieldPath: metadata.spacespace
 
-   PersistentVolumeClaim:
-      metadata: 
-       name: relaisData
-1 Gi
-ReadWriteOnce
+
+
+
        volumeMounts: 
        - name: relaisData
-       mountpath:/var/lib/postgresql/data
+       mountpath: /var/lib/postgresql/data
+       spec:
+       accessModes:
+       - ReadWriteOnce
+       ressources:
+         requests:
+           storage: 1Gi
 ---
 apiVersion: v1
 kind: Service
