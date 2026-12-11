@@ -13,6 +13,10 @@ metadata:
     app: relais-api
       image: ghcr.io/jsurquin/relais-api:latest
             ContainerPort: 3000
+            env:
+            ValueFrom: SecretKeyRef:
+              name: relais-db
+              key: DATABASE_URL
 ---
 
 apiVersion: v1
