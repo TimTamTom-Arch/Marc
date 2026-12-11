@@ -34,6 +34,10 @@ metadata:
     VolumeClaimTemplates:
       metadata: 
        name: VolumeData
+
+       volumeMounts: 
+       - name: VolumeData
+       mountpath:
 ---
 apiVersion: v1
 kind: Service
