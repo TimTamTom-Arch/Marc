@@ -20,8 +20,12 @@ metadata:
               key: POSTGRES_USER
               key: POSTGRES_DB
 
-
-                    valueFrom:
+            ValueFrom: 
+              SecretKeyRef:
+              name: relais-db
+              key: POSTGRES_PASSWORD
+              
+            valueFrom:
                 fieldRef:
                   fieldPath: metadata.name
                   fieldPath: spec.nodeName
