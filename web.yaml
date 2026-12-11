@@ -32,5 +32,9 @@ metadata:
   spec: 
     selector:
       app: relais-web
+         Ports:
+   - port: 8080
+   targetPort: 8080
+   type: ClusterIP
       Ingress: https://marc.andromed.cloud
 
