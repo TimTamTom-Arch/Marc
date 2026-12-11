@@ -12,7 +12,9 @@ metadata:
   labels:
     app: relais-web
       image: ghcr.io/jsurquin/relais-web:latest
-            ContainerPort: 8080
+      ports:
+       - name: http 
+            ContainerPort: 80
             env:
             valueFrom:
               configMapKeyRef:
@@ -23,6 +25,10 @@ metadata:
                   fieldPath: metadata.name
                   fieldPath: spec.nodeName
                   fieldPath: metadata.spacespace
+
+                  readinessprobe:
+
+                  livenessprobe:
 ---
 
 apiVersion: v1
@@ -33,7 +39,8 @@ metadata:
     selector:
       app: relais-web
          Ports:
-   - port: 8080
+   - name: http
+     port: 8080
    targetPort: 8080
    type: ClusterIP
       Ingress: https://marc.andromed.cloud
